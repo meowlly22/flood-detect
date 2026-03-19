@@ -1,0 +1,13 @@
+tensorflow-macos
+keras
+opencv-python
+rasterio
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+pydot
+fastapi
+uvicorn
+python-multipart
